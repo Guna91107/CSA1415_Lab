@@ -1,0 +1,23 @@
+digraph LAttributedTree {
+	nodesep=0.9 rankdir=TB ranksep=1.0 splines=polyline
+	fontsize=20 label="L-Attributed Syntax Tree" labelloc=t
+	N0 [label="+
+Inh : Root
+Syn : 14" fillcolor=lightskyblue fontsize=14 shape=circle style=filled]
+	N1 [label="a
+Inh : +
+Syn : 2" fillcolor=palegreen fontsize=14 shape=ellipse style=filled]
+	N0 -> N1
+	N2 [label="*
+Inh : +
+Syn : 12" fillcolor=lightskyblue fontsize=14 shape=circle style=filled]
+	N3 [label="b
+Inh : *
+Syn : 3" fillcolor=palegreen fontsize=14 shape=ellipse style=filled]
+	N2 -> N3
+	N4 [label="c
+Inh : *
+Syn : 4" fillcolor=palegreen fontsize=14 shape=ellipse style=filled]
+	N2 -> N4
+	N0 -> N2
+}
