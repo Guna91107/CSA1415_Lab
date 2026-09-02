@@ -1,0 +1,2 @@
+Compiler design is easy.
+Compiler design is interesting.
